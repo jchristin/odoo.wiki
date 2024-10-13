@@ -25,3 +25,7 @@
 	1. Dans les paramètres généraux, mettre à jour les informations concernant l'association et les utilisateurs
 	2. Dans la liste des applications activer l'application "Point de Vente"
 	3. Dans les paramètres d'inventaire, section Produits, activer les unités de mesure
+
+## Sauvegarde
+- Penser à faire des sauvegardes régulières de la base de données, idéalement tout les jours
+- Se rendre à l'adresse [http://localhost:8069/web/database/manager](http://localhost:8069/web/database/manager) et cliquer sur le bouton "backup"
