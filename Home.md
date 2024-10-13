@@ -17,10 +17,11 @@
 		`cd odoo`
 		`sudo ./setup/debinstall.sh`
 4. Lancer Odoo
-	1. Exécuter la ligne de commande suivante : `python3 odoo-bin`
-	2. Odoo devrait être accessible à l'adresse [http://localhost:8069](http://localhost:8069)
-	3. Renseigner les informations demandées pour la première utilisation
+	1. Ouvrir un terminal dans le répertoire Odoo
+	2. Exécuter la ligne de commande suivante : `python3 odoo-bin`
+	3. Odoo devrait être accessible à l'adresse [http://localhost:8069](http://localhost:8069)
 5. Configurer Odoo ([documentation](https://www.odoo.com/documentation/17.0/fr/applications.html))
+	1. Le gestionnaire de base de données se trouve à l'adresse [http://localhost:8069/web/database/manager](http://localhost:8069/web/database/manager)
 	1. Dans les paramètres généraux, mettre à jour les informations concernant l'association et les utilisateurs
 	2. Dans la liste des applications activer l'application "Point de Vente"
 	3. Dans les paramètres d'inventaire, section Produits, activer les unités de mesure
