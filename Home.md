@@ -8,7 +8,7 @@
 	2. Redémarrer l'ordinateur
 3. Installer Odoo ([documentation](https://www.odoo.com/documentation/17.0/fr/administration/on_premise/source.html))
 	1. Installer Git. Exécuter la ligne de commande suivante : `sudo apt install git`
-	2. Cloner le dépôt Odoo. Exécuter la ligne de commande suivante : `git clone https://github.com/odoo/odoo.git`
+	2. Cloner le dépôt Odoo. Exécuter la ligne de commande suivante : `git clone https://github.com/jchristin/odoo.git`
 	3. Installer PostgreSQL. Exécuter les lignes de commande suivante : 
 		`sudo apt install postgresql postgresql-client`
 		`sudo -u postgres createuser -d -R -S $USER`
