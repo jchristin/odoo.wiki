@@ -17,7 +17,7 @@
 		`cd odoo`
 		`sudo ./setup/debinstall.sh`
 4. Lancer Odoo
-	1. Exécuter la ligne de commande suivante : `python3 odoo-bin -d arru` ('arru' étant le nom de la base de données)
+	1. Exécuter la ligne de commande suivante : `python3 odoo-bin -d arru --without-demo=all` ('arru' étant le nom de la base de données)
 	2. Odoo devrait être accessible à l'adresse [http://localhost:8069](http://localhost:8069)
 	3. Se connecter avec le compte administrateur de base : utilisez admin comme adresse email et, à nouveau, admin comme mot de passe
 5. Configurer Odoo ([documentation](https://www.odoo.com/documentation/17.0/fr/applications.html))
