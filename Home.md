@@ -21,6 +21,6 @@
 	2. Odoo devrait être accessible à l'adresse [http://localhost:8069](http://localhost:8069)
 	3. Renseigner les informations demandées pour la première utilisation
 5. Configurer Odoo ([documentation](https://www.odoo.com/documentation/17.0/fr/applications.html))
-	3. Dans les paramètres généraux, mettre à jour les informations concernant l'association et les utilisateurs
-	5. Dans la liste des applications activer l'application "Point de Vente"
-	5. Dans les paramètres d'inventaire, section Produits, activer les unités de mesure
+	1. Dans les paramètres généraux, mettre à jour les informations concernant l'association et les utilisateurs
+	2. Dans la liste des applications activer l'application "Point de Vente"
+	3. Dans les paramètres d'inventaire, section Produits, activer les unités de mesure
