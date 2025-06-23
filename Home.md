@@ -25,7 +25,7 @@
 	1. Dans les paramètres généraux, mettre à jour les informations concernant l'association et les utilisateurs
 	2. Dans la liste des applications activer l'application "Point de Vente"
 	3. Dans les paramètres d'inventaire, section Produits, activer les unités de mesure
-        4. Dans les paramètres Point de Vente > Périphériques connectés, cocher IotBox et balance électronique puis renseigner l'adresse IP : 192.168.1.12:80
+	4. Dans les paramètres Point de Vente > Périphériques connectés, cocher IotBox et balance électronique puis renseigner l'adresse IP : 192.168.1.12:80
 
 ## Sauvegarde
 - Penser à faire des sauvegardes régulières de la base de données, idéalement tout les jours
